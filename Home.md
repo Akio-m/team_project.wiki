@@ -1,1 +1,4 @@
 Welcome to the team_project wiki!
+
+♡メンバーの自己紹介だ〜♡
+ぎふ
