@@ -4,3 +4,4 @@ Welcome to the team_project wiki!
 ぎふ
 伊藤
 儀保
+いとす
